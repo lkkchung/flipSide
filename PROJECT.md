@@ -2,7 +2,7 @@
 
 A minimalist, free flashcard web app for phones. Each deck is a CSV file. The first deck is Korean vocabulary.
 
-**Status:** version one is built and works locally. Not yet pushed to GitHub or live.
+**Status:** version one has been live at https://lkkchung.github.io/flipSide/ since 19 December 2026. Tested in Chrome at phone sizes, but not yet on a real phone or in Safari.
 
 ## Why it exists
 
@@ -152,7 +152,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no server.
 ## Hosting
 
 - **Code:** https://github.com/lkkchung/flipSide (public)
-- **Live app:** GitHub Pages, which updates on each push. Expected address: https://lkkchung.github.io/flipSide/ (not turned on yet)
+- **Live app:** https://lkkchung.github.io/flipSide/, on GitHub Pages from the `main` branch. It updates about a minute after each push.
 - here.now was considered. GitHub Pages was chosen because the code is on GitHub anyway and no second service is needed.
 
 ## Known limits
@@ -163,7 +163,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no server.
 
 ## Open questions
 
-1. Keep `flipSide` as the repo name, or change it to lowercase `flipside` so the address is easier to type? Best settled before launch.
+1. Keep `flipSide` as the repo name, or change it to lowercase `flipside` so the address is easier to type? The app is live now, so a rename changes its address and resets saved progress for anyone who has used it. The sooner it's decided, the fewer people that affects.
 2. 53 words appear more than once with different meanings, and the front of the card doesn't say which one is meant. Should those cards show the part of speech on the front as a hint?
 3. **Missed words pile up at 15%.** The weak-word places fill up faster than they empty, and the extra words wait until all the new words are used up. A simulation of 30 sessions of 20 cards, assuming weak words are answered right 60% of the time:
 
