@@ -1,0 +1,1001 @@
+﻿Rank,Korean,Part of speech,English definition,Example sentence
+1,것,dependent noun,"thing; fact; the one (used after a modifier: 먹을 것 ""something to eat"")",이건 제가 어제 산 것이에요.
+2,하다,verb,to do; to make; to say (general-purpose verb),주말에 친구하고 같이 운동을 해요.
+3,있다,auxiliary verb,(auxiliary; after -고) to be in the middle of doing; (after -어/아) to remain in a state,동생은 지금 방에서 숙제를 하고 있어요.
+4,있다,adjective,to exist; to be (located); to have,우리 집 근처에 큰 공원이 있어요.
+5,되다,verb,to become; to be done; to be possible/acceptable,저는 나중에 건축가가 되고 싶어요.
+6,수,dependent noun,"way; means; ability (in -ㄹ 수 있다/없다 ""can/cannot"")",저는 한국어로 이메일을 쓸 수 있어요.
+7,하다,auxiliary verb,"(auxiliary) used in patterns like -게 하다 ""to make/let someone do"" and -아야 하다 ""must""",내일은 일찍 일어나야 해요.
+8,나,pronoun,"I; me (casual, used with equals or younger people)",나는 커피보다 차를 더 좋아해.
+9,그,determiner,that (determiner; something near the listener or already mentioned),그 영화 정말 재미있었어요.
+10,없다,adjective,to not exist; to not have; to be absent,오늘은 시간이 없어서 못 가요.
+11,않다,auxiliary verb,(auxiliary; after -지) not (forms the long negative),이 김치는 별로 맵지 않아요.
+12,사람,noun,person; people,그 식당에는 항상 사람이 많아요.
+13,우리,pronoun,"we; us; our (also used for ""my"" in 우리 집, 우리 엄마)",우리 가족은 서울에 살아요.
+14,이,determiner,this (determiner; something near the speaker),이 가방은 얼마예요?
+15,그,pronoun,he; that person; that (pronoun for something already mentioned),그는 매일 아침 공원을 걸어요.
+16,아니다,adjective,to not be (negative of 이다),저는 학생이 아니에요.
+17,보다,verb,to see; to look at; to watch,저녁에 가족과 함께 영화를 봤어요.
+18,등,dependent noun,and so on; etc.,"시장에서 사과, 배, 귤 등을 샀어요."
+19,때,noun,time; when; occasion,어렸을 때 부산에서 살았어요.
+20,거,dependent noun,thing (casual spoken form of 것),이거 누구 거예요?
+21,보다,auxiliary verb,(auxiliary; after -어/아) to try doing something,이 옷을 한번 입어 보세요.
+22,같다,adjective,to be the same; to be like; to seem,저도 같은 생각이에요.
+23,주다,auxiliary verb,(auxiliary; after -어/아) to do something for someone,친구가 길을 가르쳐 줬어요.
+24,대하다,verb,"to be about; to concern (usually -에 대해/대한 ""about"")",한국 역사에 대해 공부하고 있어요.
+25,가다,verb,to go,내일 아침에 회사에 가요.
+26,년,dependent noun,year (counter: 2026년),저는 2026년에 한국에 왔어요.
+27,한,determiner,"one (native Korean, before counters: 한 개, 한 명); about; the same",커피 한 잔 주세요.
+28,말,noun,words; speech; language,그 사람은 말을 천천히 해요.
+29,일,noun,work; job; matter; event,오늘은 일이 많아서 늦게 끝났어요.
+30,이,pronoun,this (pronoun); this person,이는 매우 중요한 문제입니다.
+31,때문,dependent noun,"because of; reason (used as -기 때문에, 때문에)",비 때문에 경기가 취소됐어요.
+32,말하다,verb,to speak; to say; to tell,천천히 말해 주세요.
+33,위하다,verb,"to do for the sake of (usually -을/를 위해 ""for"")",건강을 위해 매일 걸어요.
+34,그러나,adverb,"however; but (formal, sentence-initial)",열심히 준비했다. 그러나 결과는 좋지 않았다.
+35,오다,verb,to come,친구가 다음 주에 한국에 와요.
+36,알다,verb,to know; to understand; to find out,그 사람 전화번호를 알아요?
+37,씨,dependent noun,Mr./Ms. (title after a name: 민수 씨),"지영 씨, 오늘 시간 있어요?"
+38,그렇다,adjective,to be so; to be like that,"아, 그렇군요. 몰랐어요."
+39,크다,adjective,to be big; to be large; to be tall,이 신발은 저한테 좀 커요.
+40,또,adverb,again; also; and,또 만나요!
+41,일,dependent noun,day (counter for days: 삼 일),휴가는 오 일 동안이에요.
+42,사회,noun,society,한국 사회는 아주 빠르게 변하고 있어요.
+43,많다,adjective,to be many; to be much; to be plenty,이 동네에는 카페가 많아요.
+44,안,adverb,"not (short negative, placed before a verb)",저는 아침을 안 먹어요.
+45,좋다,adjective,to be good; to be nice; to like (with -이/가),오늘 날씨가 정말 좋네요.
+46,더,adverb,more; further,조금 더 주세요.
+47,받다,verb,to receive; to get,생일에 친구한테서 꽃을 받았어요.
+48,그것,pronoun,that thing; it,그것은 제 책이에요.
+49,집,noun,house; home,집에 가서 좀 쉬고 싶어요.
+50,나오다,verb,to come out; to appear; to be served,지하철역 3번 출구로 나오세요.
+51,따르다,verb,to follow; to obey; to pour (a drink),가이드를 따라 걸었어요.
+52,그리고,adverb,and; and then (connects sentences),밥을 먹었어요. 그리고 산책을 했어요.
+53,문제,noun,problem; question; issue,이 문제는 좀 어려워요.
+54,그런,determiner,such; that kind of,그런 말은 하지 마세요.
+55,살다,verb,to live; to be alive,저는 지금 서울에 살아요.
+56,저,pronoun,"I; me (humble, polite form)",저는 미국에서 왔어요.
+57,못하다,auxiliary verb,(auxiliary; after -지) cannot; to be unable to,어제는 바빠서 운동하지 못했어요.
+58,생각하다,verb,to think; to consider,그 문제에 대해 다시 생각해 볼게요.
+59,모르다,verb,to not know; to be unaware of,저는 그 사람 이름을 몰라요.
+60,속,noun,inside; the inner part; stomach (속이 안 좋다),가방 속에 지갑이 있어요.
+61,만들다,verb,to make; to create; to build,아이들과 함께 쿠키를 만들었어요.
+62,데,dependent noun,place; occasion; case (after a modifier),이 근처에 조용히 일할 데가 있어요?
+63,두,determiner,"two (native Korean, before counters: 두 명, 두 개)",사과 두 개 주세요.
+64,앞,noun,front; ahead; the future,학교 앞에서 만나요.
+65,경우,noun,case; situation; instance,비가 오는 경우에는 행사가 취소됩니다.
+66,중,dependent noun,middle; among; in the middle of (doing),지금 회의 중이에요.
+67,어떤,determiner,what kind of; which; some,어떤 음식을 좋아해요?
+68,잘,adverb,well; skillfully; often,김치를 잘 먹어요.
+69,그녀,pronoun,she; her (mostly in writing),그녀는 피아노를 아주 잘 친다.
+70,먹다,verb,to eat,점심에 비빔밥을 먹었어요.
+71,오다,auxiliary verb,(auxiliary; after -어/아) to have been doing up to now,저는 10년 동안 이 일을 해 왔어요.
+72,자신,noun,oneself; self,자신을 너무 몰아붙이지 마세요.
+73,문화,noun,culture,한국 문화에 관심이 많아요.
+74,원,dependent noun,won (Korean currency),이 커피는 오천 원이에요.
+75,생각,noun,thought; idea; opinion,좋은 생각이 있어요.
+76,어떻다,adjective,to be how; to be like what,요즘 어떻게 지내세요?
+77,명,dependent noun,"people (counter for persons, Sino-Korean numbers: 삼 명)",모임에 이십 명이 왔어요.
+78,통하다,verb,to go through; to pass through; to be understood (뜻이 통하다),이 길을 통해서 가면 더 빨라요.
+79,그러다,verb,to do so; to say so; to act that way,왜 그래요? 무슨 일 있어요?
+80,소리,noun,sound; noise; voice,밖에서 이상한 소리가 났어요.
+81,다시,adverb,again; once more,다시 한번 말해 주세요.
+82,다른,determiner,other; different (determiner),다른 색은 없어요?
+83,이런,determiner,this kind of; such (determiner),이런 날씨에는 집에 있는 게 좋아요.
+84,여자,noun,woman; female,그 여자는 제 동료예요.
+85,개,dependent noun,piece; item (counter for things),빵 세 개 주세요.
+86,정도,noun,degree; extent; about (approximately),한 시간 정도 걸려요.
+87,뒤,noun,back; behind; later,건물 뒤에 주차장이 있어요.
+88,듣다,verb,to hear; to listen; to take (a class),저는 매일 한국 노래를 들어요.
+89,다,adverb,all; everything; completely,숙제를 다 했어요.
+90,좀,adverb,a little; please (softens a request),좀 도와주시겠어요?
+91,들다,verb,"to enter; to cost (money, time); to like (마음에 들다)",이 디자인이 마음에 들어요.
+92,싶다,auxiliary adjective,(auxiliary; after -고) to want to,저는 제주도에 가고 싶어요.
+93,보이다,verb,to be seen; to be visible; to seem,여기서 남산타워가 보여요.
+94,가지다,verb,to have; to hold; to own,저는 차를 가지고 있어요.
+95,함께,adverb,together; with,다 함께 사진을 찍어요.
+96,아이,noun,child; kid,아이가 공원에서 놀고 있어요.
+97,지나다,verb,to pass; to go by; to elapse,한국에 온 지 두 달이 지났어요.
+98,많이,adverb,a lot; much; many,많이 드세요.
+99,시간,noun,time; hour,시간이 있으면 같이 점심 먹어요.
+100,너,pronoun,"you (casual, to equals or younger people)",너는 뭐 먹고 싶어?
+101,주다,verb,to give,친구에게 선물을 줬어요.
+102,인간,noun,human being; person; humankind,인간은 혼자 살 수 없다.
+103,사실,noun,fact; truth; actually (사실은),사실은 저도 잘 몰라요.
+104,나다,verb,to come out; to occur; to break out; to grow (a sprout),어제 집 근처에서 사고가 났어요.
+105,이렇다,adjective,to be like this; to be this way,이렇게 하면 돼요.
+106,어머니,noun,mother,어머니께서 김치를 보내 주셨어요.
+107,눈,noun,eye,눈이 피곤해요.
+108,뭐,pronoun,what (casual form of 무엇),뭐 먹을래요?
+109,점,noun,point; dot; aspect; score,이 디자인의 좋은 점은 단순하다는 거예요.
+110,의하다,verb,to be based on; to be due to (usually -에 의해/의하면),일기 예보에 의하면 내일 비가 온대요.
+111,시대,noun,era; period; age,조선 시대의 건축은 아주 아름다워요.
+112,다음,noun,next; following,다음 주에 다시 만나요.
+113,이러하다,adjective,to be like this (formal form of 이렇다),이러한 문제는 쉽게 해결되지 않는다.
+114,누구,pronoun,who,저분은 누구세요?
+115,전,noun,before; previous; ago,세 시 전에 도착할게요.
+116,곳,noun,place; spot,조용한 곳에서 이야기해요.
+117,여러,determiner,several; various; many,여러 나라를 여행했어요.
+118,안,noun,inside; interior,안으로 들어오세요.
+119,하나,numeral,"one (native Korean number, used when counting)","하나, 둘, 셋!"
+120,세계,noun,world,세계 여러 나라에서 관광객이 와요.
+121,버리다,auxiliary verb,(auxiliary; after -어/아) to end up doing; to do completely (often with regret or relief),케이크를 다 먹어 버렸어요.
+122,위,noun,top; above; upstairs,책상 위에 휴대폰이 있어요.
+123,운동,noun,exercise; sports; (social) movement,아침마다 운동을 해요.
+124,퍼센트,dependent noun,percent,가격이 20퍼센트 올랐어요.
+125,학교,noun,school,아들이 새 학교에 다니기 시작했어요.
+126,자기,pronoun,oneself; self (reflexive pronoun),그는 자기 일을 아주 좋아해요.
+127,가장,adverb,most; the most,이 메뉴가 가장 인기가 많아요.
+128,대통령,noun,president (of a country),대통령이 오늘 연설을 했어요.
+129,가지,dependent noun,kind; sort; type (counter: 몇 가지),저는 세 가지 언어를 할 수 있어요.
+130,들다,verb,to hold; to lift; to carry in hand,무거운 상자를 들고 계단을 올라갔어요.
+131,시작하다,verb,to start; to begin,수업은 아홉 시에 시작해요.
+132,바로,adverb,right; exactly; immediately,집에 도착하면 바로 연락할게요.
+133,어느,determiner,which; a certain (determiner),어느 나라에서 왔어요?
+134,그래서,adverb,so; therefore; that is why,비가 왔어요. 그래서 집에 있었어요.
+135,무엇,pronoun,what (formal),이것은 무엇입니까?
+136,정부,noun,government,정부가 새로운 정책을 발표했어요.
+137,모든,determiner,all; every (determiner),모든 학생이 시험에 합격했어요.
+138,번,dependent noun,"time(s); number (counter: 세 번, 2번 출구)",그 영화를 세 번 봤어요.
+139,그거,pronoun,that thing (casual),그거 저한테 주세요.
+140,돈,noun,money,돈을 좀 아껴야 해요.
+141,국가,noun,nation; state; country,국가 경제가 점점 좋아지고 있어요.
+142,그런데,adverb,by the way; but; however (conversational),그런데 오늘 몇 시에 끝나요?
+143,날,noun,day; date; weather (날이 좋다),날이 따뜻해서 산책했어요.
+144,여기,pronoun,here; this place,여기에 앉으세요.
+145,모두,adverb,all; everyone; in total,모두 얼마예요?
+146,여성,noun,woman; female (formal),이 회사는 여성 직원이 많아요.
+147,친구,noun,friend,주말에 친구를 만났어요.
+148,마음,noun,mind; heart; feeling,마음이 편해요.
+149,후,noun,after; later,수업 후에 커피 마셔요.
+150,가다,auxiliary verb,(auxiliary; after -어/아) to keep going; to progress (a change continuing),날씨가 점점 추워져 가요.
+151,놓다,auxiliary verb,(auxiliary; after -어/아) to do in advance; to leave in a state,발표 자료를 미리 준비해 놓았어요.
+152,관계,noun,relationship; relation; connection,두 나라의 관계가 좋아졌어요.
+153,아버지,noun,father,아버지는 은행에서 일하세요.
+154,남자,noun,man; male,저 남자는 제 남편이에요.
+155,어디,pronoun,where (what place),화장실이 어디예요?
+156,몸,noun,body,몸이 좀 안 좋아요.
+157,얼굴,noun,face,얼굴이 빨개졌어요.
+158,들어가다,verb,to go in; to enter,안으로 들어가세요.
+159,왜,adverb,why,왜 늦었어요?
+160,나타나다,verb,to appear; to show up,갑자기 고양이가 나타났어요.
+161,말다,auxiliary verb,"(auxiliary) do not (used in -지 마세요 ""please don't"")",여기서 사진을 찍지 마세요.
+162,지역,noun,region; area; district,이 지역은 겨울에 눈이 많이 와요.
+163,다르다,adjective,to be different,한국어와 영어는 문법이 많이 달라요.
+164,모습,noun,appearance; figure; look,그 사람의 웃는 모습이 좋아요.
+165,물,noun,water,물 한 잔 주세요.
+166,만나다,verb,to meet,오늘 저녁에 친구를 만나요.
+167,내다,verb,to pay; to submit; to put out; to make (길을 내다),숙제를 선생님께 냈어요.
+168,보이다,verb,to show (let someone see),여권을 보여 주세요.
+169,쓰다,verb,to write,한국어로 일기를 써요.
+170,이것,pronoun,this thing; this,이것은 얼마예요?
+171,없이,adverb,without,우산 없이 나갔어요.
+172,이번,noun,this time; this (coming) one,이번 주말에 뭐 해요?
+173,길,noun,road; street; way,길을 잃어버렸어요.
+174,생활,noun,life; daily living,한국 생활은 어때요?
+175,쓰다,verb,"to use; to spend (money, time)",이 컴퓨터를 써도 돼요?
+176,지금,noun,now; the present (noun),지금이 가장 중요한 때예요.
+177,뿐,dependent noun,only; just (after a modifier: -ㄹ 뿐이다),저는 제 일을 했을 뿐이에요.
+178,사이,noun,between; relationship; interval,두 건물 사이에 카페가 있어요.
+179,방법,noun,method; way,좋은 방법을 찾았어요.
+180,새롭다,adjective,to be new; to be fresh,새로운 프로젝트를 시작했어요.
+181,우리나라,noun,our country; Korea (as Koreans say it),우리나라의 가을은 정말 아름다워요.
+182,내다,auxiliary verb,(auxiliary; after -어/아) to do through to the end; to manage to (참아 내다),힘든 시간을 잘 견뎌 냈어요.
+183,앉다,verb,to sit,여기 앉아도 돼요?
+184,처음,noun,beginning; the first time,처음 뵙겠습니다.
+185,손,noun,hand,손을 씻으세요.
+186,몇,determiner,how many; some; a few,몇 시에 만날까요?
+187,그때,noun,that time; then,그때는 정말 바빴어요.
+188,과정,noun,process; course,디자인 과정이 생각보다 길었어요.
+189,삶,noun,life (one's life),그는 행복한 삶을 살았어요.
+190,갖다,verb,to have; to hold (short form of 가지다),저는 자신감을 갖고 발표했어요.
+191,찾다,verb,to find; to look for; to withdraw (money),열쇠를 찾고 있어요.
+192,특히,adverb,especially; particularly,저는 특히 한국 음식을 좋아해요.
+193,시,dependent noun,o'clock; hour,지금 세 시예요.
+194,이상,noun,more than; above; the above,열 명 이상이 왔어요.
+195,지금,adverb,now; right now (adverb),지금 가고 있어요.
+196,나가다,verb,to go out; to leave; to exit,잠깐 밖에 나갔다 올게요.
+197,이야기,noun,story; talk; conversation,재미있는 이야기를 들었어요.
+198,교육,noun,education,아이들 교육에 관심이 많아요.
+199,사다,verb,to buy,시장에서 과일을 샀어요.
+200,경제,noun,economy,요즘 경제가 어렵다고 해요.
+201,아직,adverb,still; yet (not yet),아직 점심을 안 먹었어요.
+202,잡다,verb,to catch; to grab; to hold; to book (a time or room),택시를 잡았어요.
+203,같이,adverb,together; alike,같이 가요.
+204,선생님,noun,teacher,"선생님, 질문이 있어요."
+205,예술,noun,art; the arts,그는 예술을 사랑하는 사람이에요.
+206,서다,verb,to stand; to stop (a vehicle),버스가 정류장에 섰어요.
+207,못,adverb,"cannot (short form, placed before a verb)",저는 수영을 못 해요.
+208,역사,noun,history,한국 역사를 배우고 있어요.
+209,읽다,verb,to read,매일 신문을 읽어요.
+210,이제,adverb,"now (from now on, as things have changed)",이제 집에 갈 시간이에요.
+211,결과,noun,result; outcome,시험 결과가 나왔어요.
+212,내용,noun,content; contents,이 책의 내용이 어려워요.
+213,물론,adverb,of course; naturally,물론이죠. 같이 가요.
+214,동안,noun,during; while; for (a period),방학 동안 한국어를 공부했어요.
+215,책,noun,book,이 책을 다 읽었어요.
+216,일어나다,verb,to get up; to wake up; to happen,저는 매일 여섯 시에 일어나요.
+217,당신,pronoun,you (formal; also between spouses); dear,당신의 의견을 듣고 싶습니다.
+218,시장,noun,market,주말에 시장에 갔어요.
+219,넣다,verb,to put in; to insert,가방에 책을 넣었어요.
+220,중요하다,adjective,to be important,이 회의는 아주 중요해요.
+221,무슨,determiner,what kind of; what (determiner),무슨 일이에요?
+222,느끼다,verb,to feel,추위를 느껴요.
+223,어렵다,adjective,to be difficult; to be hard,한국어 발음이 좀 어려워요.
+224,힘,noun,strength; power; energy,힘이 없어요.
+225,너무,adverb,too; too much; very,너무 비싸요.
+226,나라,noun,country; nation,어느 나라 사람이에요?
+227,부르다,verb,to call; to sing; to be full (배가 부르다),이름을 부르면 대답하세요.
+228,의미,noun,meaning; significance,이 단어의 의미가 뭐예요?
+229,자리,noun,seat; place; position,이 자리 비었어요?
+230,밝히다,verb,to reveal; to make clear; to light up,경찰이 사고 원인을 밝혔어요.
+231,죽다,verb,to die,키우던 화분이 죽었어요.
+232,이미,adverb,already,그 영화는 이미 봤어요.
+233,쪽,dependent noun,side; direction; way,오른쪽으로 가세요.
+234,정치,noun,politics,저는 정치에 별로 관심이 없어요.
+235,국민,noun,the people; citizens (of a nation),국민 모두가 선거에 참여해야 해요.
+236,생명,noun,life (biological); vitality,생명은 무엇보다 소중해요.
+237,얘기,noun,story; talk (casual form of 이야기),나중에 얘기해요.
+238,학생,noun,student,저는 대학생이에요.
+239,연구,noun,research; study,그는 도시 계획을 연구하고 있어요.
+240,엄마,noun,mom,"엄마, 배고파요."
+241,이름,noun,name,이름이 뭐예요?
+242,하나,noun,one; the same; one thing (noun),우리는 마음이 하나예요.
+243,내리다,verb,"to come down; to fall (rain, snow); to get off",어제 눈이 많이 내렸어요.
+244,사건,noun,incident; event; case,그 사건은 뉴스에 나왔어요.
+245,및,adverb,"and; as well as (formal, written)",신청서 및 서류를 제출하세요.
+246,쉽다,adjective,to be easy,이 문제는 쉬워요.
+247,짓다,verb,"to build; to make (rice, a name, a smile)",이 집은 백 년 전에 지었어요.
+248,또한,adverb,also; as well (formal),그녀는 디자이너이자 또한 작가이다.
+249,이유,noun,reason,늦은 이유가 뭐예요?
+250,또는,adverb,or; either,커피 또는 차를 드릴까요?
+251,필요하다,adjective,to be necessary; to need (with -이/가),여권이 필요해요.
+252,글,noun,writing; text; letters,그 사람은 글을 잘 써요.
+253,생기다,verb,to come into being; to happen; to look (잘생기다),집 앞에 새 카페가 생겼어요.
+254,사용하다,verb,to use,이 앱을 사용해 본 적 있어요?
+255,남편,noun,husband,남편은 요리를 잘해요.
+256,들어오다,verb,to come in; to enter,들어오세요.
+257,밖,noun,outside; exterior,밖에 비가 와요.
+258,세상,noun,the world; society (everyday sense),세상에는 좋은 사람이 많아요.
+259,작다,adjective,to be small; to be short (height),방이 좀 작아요.
+260,타다,verb,to ride; to take (a vehicle),저는 지하철을 타고 출근해요.
+261,대학,noun,university; college,형은 대학에서 건축을 전공했어요.
+262,작품,noun,work (of art); piece; production,이 작품은 유명한 화가가 그렸어요.
+263,상황,noun,situation; circumstances,지금 상황이 좀 복잡해요.
+264,가운데,noun,middle; center; among,여러 색 가운데 파란색이 제일 좋아요.
+265,보내다,verb,to send; to spend (time),부모님께 사진을 보냈어요.
+266,두다,verb,to put; to place; to leave (somewhere),열쇠를 어디에 뒀어요?
+267,즉,adverb,that is; namely; in other words,"그는 저의 은사, 즉 대학 시절 선생님이에요."
+268,따라서,adverb,therefore; accordingly (formal),비용이 올랐다. 따라서 가격도 올려야 한다.
+269,상태,noun,condition; state,차 상태가 아주 좋아요.
+270,이후,noun,after; since; thereafter,졸업 이후에 미국으로 갔어요.
+271,당시,noun,at that time; those days,당시에는 인터넷이 없었어요.
+272,문학,noun,literature,한국 문학을 읽어 보고 싶어요.
+273,더욱,adverb,even more; further,날씨가 더욱 추워졌어요.
+274,아주,adverb,very; really; quite,이 집은 아주 넓어요.
+275,지방,noun,province; region; the provinces (outside Seoul),지방에 계신 부모님을 뵈러 가요.
+276,밤,noun,night,밤에 잠을 잘 못 잤어요.
+277,높다,adjective,to be high; to be tall (buildings),이 건물은 정말 높아요.
+278,최근,noun,recent; lately,최근에 이사했어요.
+279,채,dependent noun,as it is; while still (in -ㄴ 채로),신발을 신은 채로 들어오지 마세요.
+280,현실,noun,reality,꿈과 현실은 달라요.
+281,환경,noun,environment; surroundings,환경을 보호해야 해요.
+282,컴퓨터,noun,computer,컴퓨터가 갑자기 꺼졌어요.
+283,먼저,adverb,first; before (someone/something else),먼저 가세요. 저는 나중에 갈게요.
+284,다니다,verb,"to attend (school, work) regularly; to go around",아이들이 근처 초등학교에 다녀요.
+285,얼마나,adverb,how (much); how many; how long,여기서 공항까지 얼마나 걸려요?
+286,자체,noun,itself; the thing itself,아이디어 자체는 좋아요.
+287,열다,verb,to open,창문 좀 열어 주세요.
+288,머리,noun,head; hair; brains,머리가 아파요.
+289,묻다,verb,to ask,길을 물어봐도 될까요?
+290,남다,verb,to remain; to be left over,음식이 많이 남았어요.
+291,부분,noun,part; portion; section,이 부분을 다시 설명해 주세요.
+292,기업,noun,company; business; enterprise,대기업에서 일한 적이 있어요.
+293,거기,pronoun,there (near the listener),거기서 기다려 주세요.
+294,변화,noun,change,요즘 서울은 변화가 정말 빨라요.
+295,아들,noun,son,아들이 초등학교에 다녀요.
+296,뜻,noun,meaning; intention; will,이 한자의 뜻이 뭐예요?
+297,기다리다,verb,to wait,잠깐만 기다려 주세요.
+298,떨어지다,verb,to fall; to drop; to run out; to fail (a test),지갑이 바닥에 떨어졌어요.
+299,선거,noun,election,다음 달에 선거가 있어요.
+300,관하다,verb,to be about; to concern (usually -에 관해/관한),건축에 관한 책을 읽고 있어요.
+301,분,dependent noun,minute (time),십 분 후에 출발해요.
+302,그냥,adverb,just; simply; without any particular reason,그냥 집에 있고 싶어요.
+303,나누다,verb,to divide; to share; to exchange (talk),피자를 네 조각으로 나눴어요.
+304,이용하다,verb,to use; to make use of,버스를 이용해서 출근해요.
+305,거의,adverb,almost; nearly; hardly (with negative),일이 거의 끝났어요.
+306,곧,adverb,soon; right away,곧 도착해요.
+307,중심,noun,center; core; focus,서울의 중심에 광화문이 있어요.
+308,활동,noun,activity,주말에 봉사 활동을 해요.
+309,오늘,noun,today,오늘 날씨가 좋네요.
+310,서로,adverb,each other; mutually,우리는 서로 도와요.
+311,관심,noun,interest; concern,저는 디자인에 관심이 많아요.
+312,역시,adverb,as expected; also; after all,역시 집이 최고예요.
+313,이거,pronoun,this thing (casual),이거 얼마예요?
+314,애,noun,child; kid (casual form of 아이),애들이 벌써 자요.
+315,광고,noun,advertisement; commercial,이 광고는 정말 재미있어요.
+316,나다,auxiliary verb,(auxiliary; after -고) after finishing (doing),밥을 먹고 나서 산책했어요.
+317,방,noun,room,방이 깨끗하네요.
+318,정신,noun,spirit; mind; consciousness,정신을 차리세요.
+319,이르다,verb,to arrive at; to reach; to lead to,우리는 저녁 늦게 목적지에 이르렀다.
+320,땅,noun,land; ground; soil,이 땅은 아주 비옥해요.
+321,이루다,verb,to achieve; to accomplish; to form,그는 마침내 꿈을 이루었어요.
+322,아침,noun,morning; breakfast,아침에 커피를 마셔요.
+323,웃다,verb,to smile; to laugh,아이가 크게 웃었어요.
+324,현상,noun,phenomenon,이것은 아주 흥미로운 현상이에요.
+325,두다,auxiliary verb,(auxiliary; after -어/아) to do something and keep it that way (for later),회의 내용을 메모해 두세요.
+326,떠나다,verb,to leave; to depart,내일 아침에 부산으로 떠나요.
+327,기술,noun,technology; technique; skill,한국은 기술 발전이 빨라요.
+328,전체,noun,the whole; entirety; all,전체 인원이 몇 명이에요?
+329,얻다,verb,to get; to gain; to obtain,이 경험에서 많은 것을 얻었어요.
+330,아름답다,adjective,to be beautiful,경치가 정말 아름다워요.
+331,끝,noun,end; tip,이 길 끝에 우체국이 있어요.
+332,민족,noun,ethnic group; people; nation,한민족은 오랜 역사를 가지고 있어요.
+333,간,dependent noun,between (two places/parties); interval,서울과 부산 간 기차는 자주 있어요.
+334,조사,noun,investigation; survey; research,경찰이 사고 원인을 조사하고 있어요.
+335,듯,dependent noun,as if; like (after a modifier),그는 아무 일도 없었다는 듯 웃었어요.
+336,입,noun,mouth,입을 크게 벌리세요.
+337,뭐,interjection,what?; huh (interjection of surprise),뭐? 벌써 끝났어?
+338,그대로,adverb,as it is; unchanged; exactly,이건 그대로 두세요.
+339,영화,noun,movie; film,주말에 영화 보러 갈래요?
+340,필요,noun,necessity; need,필요 없어요. 괜찮아요.
+341,줄,dependent noun,how to; the fact that (in -ㄹ 줄 알다/모르다),저는 운전할 줄 몰라요.
+342,하늘,noun,sky; heaven,하늘이 정말 맑아요.
+343,년대,dependent noun,"decade (e.g., 1990년대 ""the 1990s"")",1980년대에 이 건물이 지어졌어요.
+344,과학,noun,science,아들은 과학을 좋아해요.
+345,듯하다,auxiliary adjective,(auxiliary) to seem; to appear (in -ㄴ/는 듯하다),비가 올 듯해요.
+346,자연,noun,nature,자연 속에서 쉬고 싶어요.
+347,정말,adverb,really; truly,정말 감사합니다.
+348,구조,noun,structure,이 건물의 구조가 독특해요.
+349,결국,noun,in the end; eventually (noun used adverbially),결국 그 일을 포기했어요.
+350,밥,noun,cooked rice; meal,밥 먹었어요?
+351,입다,verb,to wear; to put on (clothes),오늘은 따뜻한 옷을 입으세요.
+352,오히려,adverb,rather; on the contrary,쉬니까 오히려 더 피곤해요.
+353,프로그램,noun,program,이 프로그램을 설치해야 해요.
+354,네,interjection,yes (polite),"네, 알겠습니다."
+355,이루어지다,verb,to be achieved; to be made up of; to take place,이 팀은 다섯 명으로 이루어져 있어요.
+356,남,noun,others; other people; stranger,남의 말을 너무 신경 쓰지 마세요.
+357,하루,noun,a day; one day,하루 종일 비가 왔어요.
+358,그림,noun,picture; painting; drawing,아이가 그림을 그리고 있어요.
+359,적,dependent noun,"experience; time (in -ㄴ 적이 있다 ""have done before"")",저는 제주도에 가 본 적이 있어요.
+360,터,dependent noun,"plan; intention; expectation (in -ㄹ 테니까, -ㄹ 터이다)",제가 먼저 갈 테니까 천천히 오세요.
+361,마시다,verb,to drink,물을 많이 마시세요.
+362,치다,verb,"to hit; to strike; to play (an instrument, tennis)",저는 피아노를 칠 수 있어요.
+363,혼자,noun,alone; by oneself,혼자 여행하는 걸 좋아해요.
+364,나가다,auxiliary verb,(auxiliary; after -어/아) to keep on doing; to carry forward,문제를 하나씩 해결해 나가요.
+365,이제,noun,now; the present time (noun),이제부터 열심히 할게요.
+366,교수,noun,professor,김 교수님은 건축을 가르치세요.
+367,술,noun,alcohol; liquor,저는 술을 잘 못 마셔요.
+368,사랑,noun,love,사랑에는 국경이 없어요.
+369,의식,noun,consciousness; awareness,환경에 대한 의식이 높아졌어요.
+370,전화,noun,telephone; phone call,나중에 전화할게요.
+371,끝나다,verb,to end; to finish; to be over,수업이 끝났어요.
+372,돌아오다,verb,to come back; to return,언제 돌아와요?
+373,맞다,verb,to be correct; to be right; to fit,"네, 맞아요."
+374,아빠,noun,dad,"아빠, 같이 놀아요."
+375,걸리다,verb,to take (time); to be hung; to be caught; to catch (a cold),집에서 회사까지 한 시간 걸려요.
+376,지키다,verb,to keep; to protect; to observe (a rule),약속을 꼭 지킬게요.
+377,한번,noun,once; one time; (let's) try,한번 해 보세요.
+378,커피,noun,coffee,커피 한 잔 할래요?
+379,가슴,noun,chest; heart; breast,가슴이 두근거려요.
+380,길다,adjective,to be long,머리가 길어요.
+381,바라보다,verb,to look at; to gaze at,창밖을 바라보았어요.
+382,알아보다,verb,to look into; to find out; to recognize,기차 시간을 알아볼게요.
+383,회사,noun,company; office; firm,회사가 강남에 있어요.
+384,맛,noun,taste; flavor,이 음식은 맛이 좋아요.
+385,대부분,noun,most; the majority,대부분의 사람들이 찬성했어요.
+386,산업,noun,industry,자동차 산업이 발전했어요.
+387,매우,adverb,very; extremely (formal),오늘은 매우 바빠요.
+388,오르다,verb,to go up; to climb; to rise,물가가 많이 올랐어요.
+389,음식,noun,food,한국 음식을 좋아해요.
+390,표정,noun,facial expression,표정이 왜 그래요?
+391,꼭,adverb,surely; certainly; without fail,꼭 다시 오세요.
+392,일부,noun,part; some,일부 사람들은 반대했어요.
+393,요즘,noun,these days; nowadays,요즘 많이 바빠요.
+394,계획,noun,plan,주말 계획이 있어요?
+395,느낌,noun,feeling; impression; sense,이 방은 느낌이 좋아요.
+396,얼마,noun,how much; some amount,이거 얼마예요?
+397,고개,noun,head; nape (in gestures: 고개를 끄덕이다); hill pass,그는 고개를 끄덕였어요.
+398,성격,noun,personality; character; nature,그 사람은 성격이 밝아요.
+399,계속,adverb,continuously; keep (doing),계속 걸어가세요.
+400,세기,noun,century,21세기는 기술의 시대예요.
+401,세우다,verb,to stand up (something); to stop (a car); to set up (a plan),여기에 차를 세워도 돼요?
+402,아내,noun,wife,아내는 출판사에서 일해요.
+403,가족,noun,family,가족과 함께 시간을 보냈어요.
+404,현재,adverb,currently; at present (adverb),현재 회의 중입니다.
+405,세,determiner,"three (native Korean, before counters: 세 개)",책을 세 권 샀어요.
+406,놓다,verb,to put; to place; to put down,가방을 의자 위에 놓으세요.
+407,발전,noun,development; progress,도시 발전에 관심이 있어요.
+408,차,noun,car; vehicle,차가 막혀요.
+409,놀다,verb,to play; to hang out; to be idle,아이들이 놀이터에서 놀아요.
+410,향하다,verb,to head toward; to face,우리는 공항으로 향했어요.
+411,관련,noun,"relation; connection (in -와 관련된 ""related to"")",이 일과 관련된 서류를 보내 주세요.
+412,형태,noun,form; shape; type,이 의자는 형태가 특이해요.
+413,각,determiner,each; every (determiner),각 방에 화장실이 있어요.
+414,도시,noun,city,서울은 큰 도시예요.
+415,작업,noun,work; operation; task,작업이 거의 끝났어요.
+416,분위기,noun,atmosphere; mood; vibe,이 카페는 분위기가 좋아요.
+417,그러하다,adjective,to be so; to be like that (formal form of 그렇다),그러한 이유로 계획을 바꿨다.
+418,자기,noun,oneself; self (noun),자기 소개를 해 주세요.
+419,나이,noun,age,나이가 어떻게 되세요?
+420,우선,adverb,first of all; to begin with,우선 손부터 씻으세요.
+421,믿다,verb,to believe; to trust,저는 당신을 믿어요.
+422,바꾸다,verb,to change; to exchange,비밀번호를 바꿨어요.
+423,낳다,verb,to give birth to; to produce,언니가 지난달에 딸을 낳았어요.
+424,바,dependent noun,"what; the thing (that); the way (formal, after a modifier)",제가 아는 바로는 그렇습니다.
+425,정보,noun,information,자세한 정보는 홈페이지를 보세요.
+426,열리다,verb,to be opened; to open; to be held (an event),문이 열렸어요. 내일 축제가 열려요.
+427,좋아하다,verb,to like,저는 비빔밥을 좋아해요.
+428,그리다,verb,to draw; to paint,아이가 가족 그림을 그렸어요.
+429,만큼,dependent noun,as much as; to the extent of,먹을 만큼만 담으세요.
+430,배우다,verb,to learn,요즘 한국어를 배우고 있어요.
+431,시,noun,poem; poetry,그는 아름다운 시를 썼어요.
+432,역할,noun,role; part,그는 이 프로젝트에서 중요한 역할을 했어요.
+433,옆,noun,side; beside; next to,제 옆에 앉으세요.
+434,행동,noun,action; behavior; conduct,말보다 행동이 중요해요.
+435,국내,noun,domestic; within the country,국내 여행을 자주 해요.
+436,비하다,verb,"to compare (usually -에 비해 ""compared to"")",작년에 비해 많이 추워요.
+437,기관,noun,institution; organization; agency; engine,정부 기관에 서류를 냈어요.
+438,입장,noun,position; standpoint; entrance (admission),제 입장도 이해해 주세요.
+439,만하다,auxiliary adjective,(auxiliary) to be worth doing (in -ㄹ 만하다),이 식당은 가 볼 만해요.
+440,예,noun,example; instance; yes (polite reply),예를 들어 설명해 주세요.
+441,아래,noun,bottom; below; under,책상 아래에 고양이가 있어요.
+442,방식,noun,method; way; manner,일하는 방식이 달라요.
+443,영향,noun,influence; effect,날씨는 기분에 영향을 줘요.
+444,그럼,adverb,then; in that case; well then (short for 그러면),그럼 내일 만나요.
+445,나서다,verb,to step forward; to come forward; to set out,그가 먼저 나서서 문제를 해결했어요.
+446,흐르다,verb,to flow; to pass (time),강물이 천천히 흘러요.
+447,저,determiner,that (over there; far from both speakers),저 건물이 우리 회사예요.
+448,깊다,adjective,to be deep,이 강은 아주 깊어요.
+449,배,noun,boat; ship; stomach; pear (homonyms),배를 타고 섬에 갔어요.
+450,내,dependent noun,"within; inside (일주일 내 ""within a week"")",일주일 내에 연락드리겠습니다.
+451,모양,noun,shape; form; appearance; seems (in -ㄴ 모양이다),구름 모양이 재미있어요.
+452,산,noun,mountain,주말에 산에 갔어요.
+453,새,determiner,new (determiner),새 차를 샀어요.
+454,하지만,adverb,but; however (conversational),피곤해요. 하지만 괜찮아요.
+455,조건,noun,condition; terms; requirement,계약 조건을 확인하세요.
+456,문,noun,door; gate,문을 닫아 주세요.
+457,꽃,noun,flower,꽃이 예쁘게 피었어요.
+458,단계,noun,stage; step; phase,지금은 첫 번째 단계예요.
+459,올리다,verb,to raise; to put up; to post (online); to hold (a ceremony),사진을 인스타그램에 올렸어요.
+460,그동안,noun,meanwhile; all this time; in the meantime,그동안 잘 지냈어요?
+461,교사,noun,"teacher (formal, profession)",저희 어머니는 중학교 교사세요.
+462,갑자기,adverb,suddenly,갑자기 비가 왔어요.
+463,넘다,verb,to exceed; to go over; to cross,벌써 열두 시가 넘었어요.
+464,지니다,verb,to keep; to possess; to carry; to bear,그는 따뜻한 마음을 지니고 있어요.
+465,바람,noun,wind; wish,바람이 많이 불어요.
+466,잘하다,verb,to do well; to be good at,그는 한국어를 잘해요.
+467,마을,noun,village,이 마을은 아주 조용해요.
+468,어리다,adjective,to be young,아이들이 아직 어려요.
+469,대표,noun,representative; delegate; CEO,그는 회사 대표로 회의에 갔어요.
+470,가능성,noun,possibility; likelihood,비가 올 가능성이 높아요.
+471,방향,noun,direction; course,방향을 잘못 들었어요.
+472,대회,noun,competition; tournament; convention,아들이 축구 대회에 나가요.
+473,목소리,noun,voice,목소리가 참 좋네요.
+474,노래,noun,song,노래를 불러 주세요.
+475,바다,noun,sea; ocean,여름에 바다에 가고 싶어요.
+476,힘들다,adjective,to be hard; to be tiring; to be difficult,오늘 일이 너무 힘들었어요.
+477,공부,noun,study; studying,도서관에서 공부해요.
+478,움직이다,verb,to move,차가 움직이지 않아요.
+479,의원,noun,member (of an assembly); lawmaker,국회 의원이 기자 회견을 했어요.
+480,노력,noun,effort; endeavor,노력하면 할 수 있어요.
+481,못하다,verb,to be worse than; to be inferior; to be unable to do,이 식당은 예전보다 맛이 못해요.
+482,전혀,adverb,(not) at all; completely (with negative),저는 전혀 몰랐어요.
+483,언니,noun,older sister (used by females),"언니, 같이 쇼핑 가요."
+484,단체,noun,group; organization; team,여러 단체가 행사에 참여했어요.
+485,분,dependent noun,person (honorific counter: 몇 분이세요?),몇 분이세요? 네 명이요.
+486,알려지다,verb,to become known; to be famous,이 식당은 비빔밥으로 알려졌어요.
+487,가능하다,adjective,to be possible,카드 결제 가능해요?
+488,능력,noun,ability; capability,그는 문제 해결 능력이 뛰어나요.
+489,주장하다,verb,to claim; to insist; to argue,그는 자신이 옳다고 주장했어요.
+490,자식,noun,children; offspring; one's kid,부모는 자식을 사랑해요.
+491,돌리다,verb,to turn; to spin; to redirect,고개를 왼쪽으로 돌리세요.
+492,불,noun,fire; light,불 좀 꺼 주세요.
+493,주민,noun,resident; inhabitant,주민들이 모여 회의를 했어요.
+494,모으다,verb,to gather; to collect; to save (money),돈을 모아서 여행을 갈 거예요.
+495,자료,noun,data; materials; resources,발표 자료를 준비했어요.
+496,존재,noun,existence; being,그는 저에게 특별한 존재예요.
+497,학년,noun,grade; year (in school),아들은 초등학교 3학년이에요.
+498,신문,noun,newspaper,아침마다 신문을 봐요.
+499,가지다,auxiliary verb,"(auxiliary; spoken, after -어/아) and so; by doing (-어 가지고)",돈을 모아 가지고 노트북을 샀어요.
+500,이해하다,verb,to understand,선생님의 설명을 이해했어요.
+501,제품,noun,product; manufactured goods,이 제품은 한국에서 만들었어요.
+502,분야,noun,field; area (of study or work),그는 디자인 분야에서 일해요.
+503,선생,noun,teacher; Mr./Ms. (respectful address),"김 선생, 오랜만이에요."
+504,돌아가다,verb,to go back; to return; to pass away (honorific euphemism),이제 집으로 돌아가요.
+505,사업,noun,business; enterprise; project,아버지는 작은 사업을 하세요.
+506,행위,noun,act; deed; behavior,그런 행위는 법으로 금지되어 있어요.
+507,수준,noun,level; standard,그의 한국어 수준이 높아요.
+508,지난해,noun,last year,지난해에 한국으로 이사했어요.
+509,표현,noun,expression; representation,이 표현은 자주 써요.
+510,기분,noun,mood; feeling,오늘 기분이 좋아요.
+511,대,dependent noun,"one's twenties, thirties, etc.; generation (20대 ""20s"")",그는 30대 중반이에요.
+512,젊다,adjective,to be young,젊을 때 여행을 많이 하세요.
+513,동시,noun,the same time; simultaneously (동시에),두 사람이 동시에 웃었어요.
+514,옷,noun,clothes; clothing,새 옷을 샀어요.
+515,기능,noun,function; feature,이 휴대폰에는 좋은 기능이 많아요.
+516,순간,noun,moment; instant,그 순간 모든 게 이해됐어요.
+517,전쟁,noun,war,전쟁은 많은 것을 파괴해요.
+518,전,determiner,"former; ex- (전 대통령 ""former president"")",그는 전 회사 동료예요.
+519,꿈,noun,dream,어젯밤에 이상한 꿈을 꿨어요.
+520,할머니,noun,grandmother,할머니께서 시골에 사세요.
+521,회의,noun,meeting; conference,세 시에 회의가 있어요.
+522,방송,noun,broadcast; broadcasting,그 방송을 봤어요?
+523,이야기하다,verb,to talk; to tell; to have a conversation,친구와 오랫동안 이야기했어요.
+524,나무,noun,tree; wood,공원에 나무가 많아요.
+525,자다,verb,to sleep,어젯밤에 일찍 잤어요.
+526,연극,noun,play; theater (drama),대학로에서 연극을 봤어요.
+527,오늘,adverb,today (adverb),오늘 뭐 해요?
+528,마찬가지,noun,the same; no different,저도 마찬가지예요.
+529,걷다,verb,to walk,매일 삼십 분씩 걸어요.
+530,노동,noun,labor; work,노동 시간이 너무 길어요.
+531,이때,noun,at this time; at this moment,바로 이때 전화가 왔어요.
+532,과거,noun,the past,과거는 잊고 앞으로 나아가요.
+533,가치,noun,value; worth,이 그림은 가치가 높아요.
+534,시간,dependent noun,"hour(s) (counter: 두 시간 ""two hours"")",여기서 부산까지 세 시간 걸려요.
+535,집단,noun,group; collective,집단 생활에 익숙해요.
+536,현대,noun,modern times; the present age,현대 건축에 관심이 많아요.
+537,살펴보다,verb,to examine; to look over carefully,계약서를 꼼꼼히 살펴보세요.
+538,장관,noun,(government) minister; secretary,교육부 장관이 발표했어요.
+539,차이,noun,difference; gap,두 가격의 차이가 커요.
+540,풀다,verb,to untie; to solve; to relieve (stress),이 문제를 풀었어요.
+541,시절,noun,days; period of one's life,학생 시절이 그리워요.
+542,물건,noun,thing; object; goods,물건을 잃어버렸어요.
+543,직접,adverb,directly; in person,직접 만나서 이야기해요.
+544,개인,noun,individual; personal,개인 정보는 공유하지 마세요.
+545,근데,adverb,but; by the way (casual short form of 그런데),근데 그거 진짜예요?
+546,발,noun,foot,발이 아파요.
+547,작가,noun,writer; author; artist,좋아하는 작가가 있어요?
+548,효과,noun,effect; result,이 약은 효과가 빨라요.
+549,불교,noun,Buddhism,한국에는 불교 사찰이 많아요.
+550,끌다,verb,to pull; to drag; to attract (attention),그 디자인은 사람들의 관심을 끌었어요.
+551,대로,dependent noun,as; in accordance with; as soon as (after a modifier),말씀하신 대로 했어요.
+552,빨리,adverb,quickly; fast,빨리 오세요.
+553,시작되다,verb,to begin; to start (intransitive),영화가 곧 시작돼요.
+554,둘,numeral,two (native Korean number),우리 둘이 같이 가요.
+555,말다,verb,to stop; to quit (as a main verb),하든지 말든지 마음대로 하세요.
+556,설명하다,verb,to explain,다시 설명해 주시겠어요?
+557,우주,noun,universe; space,우주는 정말 넓어요.
+558,시기,noun,time; timing; opportune moment,지금이 투자할 시기예요.
+559,마치,adverb,as if; just like (with 같다/처럼),그는 마치 영화배우 같아요.
+560,살,dependent noun,years old (counter for age: 열 살),아들은 일곱 살이에요.
+561,생산,noun,production,올해는 쌀 생산이 많이 늘었어요.
+562,바라다,verb,to wish; to hope; to want,건강하시길 바랍니다.
+563,강하다,adjective,to be strong; to be powerful,바람이 강하게 불어요.
+564,경험,noun,experience,해외에서 일한 경험이 있어요.
+565,음악,noun,music,음악을 들으면서 일해요.
+566,최고,noun,the best; the highest,이 집 냉면이 최고예요.
+567,나타내다,verb,to show; to express; to represent,빨간색은 열정을 나타내요.
+568,아프다,adjective,to be sick; to hurt,머리가 아파요.
+569,적다,adjective,to be few; to be little; to be small (in amount),이 일은 월급이 적어요.
+570,비,noun,rain,비가 와요.
+571,고향,noun,hometown,고향이 어디예요?
+572,놀라다,verb,to be surprised; to be startled,소식을 듣고 깜짝 놀랐어요.
+573,다양하다,adjective,to be various; to be diverse,메뉴가 다양해요.
+574,울다,verb,to cry; to weep,아기가 울어요.
+575,농민,noun,farmer; peasant,농민들이 수확을 하고 있어요.
+576,드러나다,verb,to be revealed; to come to light; to show,사실이 드러났어요.
+577,은행,noun,bank; ginkgo (homonym),은행에 가서 계좌를 만들었어요.
+578,지내다,verb,to get along; to spend (time); to live,잘 지내요?
+579,결혼,noun,marriage; wedding,결혼 축하해요!
+580,동생,noun,younger sibling,남동생이 한 명 있어요.
+581,법,noun,"law; method; way (in -는 법 ""how to"")",법을 지켜야 해요.
+582,소설,noun,novel; fiction,이 소설은 정말 재미있어요.
+583,오후,noun,afternoon; p.m.,오후 세 시에 만나요.
+584,질서,noun,order; discipline,줄을 서서 질서를 지켜 주세요.
+585,담다,verb,to put in; to fill; to contain,도시락에 반찬을 담았어요.
+586,모이다,verb,to gather; to get together,가족이 모두 모였어요.
+587,시민,noun,citizen; city resident,시민들이 광장에 모였어요.
+588,회장,noun,chairman; president (of a company or club),회장님이 회의에 참석하셨어요.
+589,빠르다,adjective,to be fast; to be quick,KTX는 아주 빨라요.
+590,스스로,adverb,by oneself; on one's own,아이가 스스로 옷을 입었어요.
+591,아기,noun,baby,아기가 자고 있어요.
+592,아저씨,noun,mister; middle-aged man; uncle (casual address),"아저씨, 이거 얼마예요?"
+593,옛날,noun,the old days; long ago,옛날에 여기는 논이었어요.
+594,이날,noun,this day; that very day,이날 많은 사람들이 모였다.
+595,제대로,adverb,properly; correctly,설명서를 제대로 읽으세요.
+596,달,dependent noun,"month(s) (counter: 세 달 ""three months"")",한국에 온 지 두 달 됐어요.
+597,던지다,verb,to throw,공을 던져 주세요.
+598,참,adverb,really; truly,참 맛있네요.
+599,공간,noun,space; room,이 공간을 작업실로 쓰고 있어요.
+600,이곳,pronoun,this place; here,이곳은 제가 제일 좋아하는 카페예요.
+601,딸,noun,daughter,딸이 한 명 있어요.
+602,마지막,noun,the last; the end,오늘이 마지막 날이에요.
+603,벌이다,verb,"to start (an event, a fight); to spread out; to hold (a party)",이웃들이 잔치를 벌였어요.
+604,병원,noun,hospital,병원에 가 보세요.
+605,자세,noun,posture; attitude,자세를 바르게 하세요.
+606,강조하다,verb,to emphasize; to stress,선생님이 발음을 강조했어요.
+607,경찰,noun,police; police officer,경찰에 신고했어요.
+608,맡다,verb,to take charge of; to take on; to keep (something for someone),이 프로젝트는 제가 맡았어요.
+609,저녁,noun,evening; dinner,저녁에 뭐 먹을까요?
+610,한편,adverb,on the other hand; meanwhile,"한편, 다른 지역에서는 비가 왔다."
+611,그러면,adverb,then; if so; in that case,그러면 내일 다시 올게요.
+612,기자,noun,reporter; journalist,기자가 인터뷰를 했어요.
+613,넓다,adjective,to be wide; to be spacious,거실이 넓어요.
+614,시험,noun,test; exam,다음 주에 시험이 있어요.
+615,잠,noun,sleep,요즘 잠을 잘 못 자요.
+616,주로,adverb,mainly; mostly,주말에는 주로 집에 있어요.
+617,훨씬,adverb,much (more); by far,이게 훨씬 좋아요.
+618,면,noun,side; aspect; surface,이 계획은 좋은 면도 있어요.
+619,통일,noun,unification; reunification,통일에 대한 생각은 사람마다 달라요.
+620,들어서다,verb,to step into; to enter; to be built (a building),이 동네에 새 아파트가 들어섰어요.
+621,건강,noun,health,건강이 제일 중요해요.
+622,가깝다,adjective,to be close; to be near,집이 회사에서 가까워요.
+623,건물,noun,building,저 건물은 유명한 건축가가 설계했어요.
+624,시설,noun,facilities,이 호텔은 시설이 좋아요.
+625,외국,noun,foreign country,외국에서 살아 본 적 있어요?
+626,밑,noun,bottom; underneath,침대 밑에 양말이 있어요.
+627,어른,noun,adult; elder; grown-up,어른들께 인사하세요.
+628,주변,noun,surroundings; vicinity; around,집 주변에 공원이 있어요.
+629,대신,noun,instead; substitute,커피 대신 차를 마셨어요.
+630,원인,noun,cause,사고 원인을 조사하고 있어요.
+631,팔다,verb,to sell,이 가게에서 과일을 팔아요.
+632,차례,noun,order; turn; sequence,제 차례예요.
+633,군,noun,military; army,그는 군에서 2년 동안 복무했어요.
+634,열심히,adverb,diligently; hard,열심히 공부하세요.
+635,일하다,verb,to work,저는 디자인 회사에서 일해요.
+636,재산,noun,property; fortune; assets,그는 많은 재산을 기부했어요.
+637,조금,noun,a little; a bit (noun),조금만 주세요.
+638,팀,noun,team,우리 팀이 이겼어요.
+639,부모,noun,parents,부모님은 미국에 계세요.
+640,약간,adverb,slightly; a little,약간 짜요.
+641,언어,noun,language,그는 다섯 개 언어를 해요.
+642,요구하다,verb,to demand; to request; to require,회사에 설명을 요구했어요.
+643,올라가다,verb,to go up; to climb,계단으로 올라가세요.
+644,첫,determiner,first (determiner),오늘이 첫 출근이에요.
+645,감독,noun,director; supervisor; coach,그 영화 감독은 유명해요.
+646,그날,noun,that day,그날은 정말 추웠어요.
+647,사실,adverb,actually; in fact (adverb),사실 저도 처음이에요.
+648,자주,adverb,often; frequently,이 식당에 자주 와요.
+649,당하다,verb,"to suffer; to undergo; to be (passive, e.g., 사고를 당하다)",그는 교통사고를 당했어요.
+650,삼다,verb,to make (someone/something) into; to regard as,그 경험을 교훈으로 삼았어요.
+651,약,determiner,about; approximately,약 한 시간 걸려요.
+652,기간,noun,period; term; duration,신청 기간이 언제까지예요?
+653,담배,noun,cigarette; tobacco,담배를 끊었어요.
+654,일으키다,verb,to cause; to raise; to start,그 발언이 논란을 일으켰어요.
+655,일단,adverb,first; once; for now,일단 먹고 이야기해요.
+656,할아버지,noun,grandfather,할아버지께서 건강하세요.
+657,조직,noun,organization; structure,회사 조직이 바뀌었어요.
+658,태어나다,verb,to be born,저는 뉴욕에서 태어났어요.
+659,공장,noun,factory,이 공장에서 자동차를 만들어요.
+660,벌써,adverb,already; so soon,벌써 열 시예요?
+661,즐기다,verb,to enjoy,주말을 즐기세요.
+662,지,dependent noun,"since (time elapsed: 온 지 두 달 ""two months since coming"")",한국어를 배운 지 일 년 됐어요.
+663,환자,noun,patient,환자가 많아서 오래 기다렸어요.
+664,변하다,verb,to change (intransitive),서울이 많이 변했어요.
+665,사고,noun,accident,어제 사고가 났어요.
+666,그래도,adverb (conjunctive),even so; still; nevertheless,비가 와요. 그래도 갈 거예요.
+667,아무리,adverb,no matter how; however (much),아무리 바빠도 밥은 드세요.
+668,맞추다,verb,"to fit; to adjust; to set (a time, an alarm)",알람을 여섯 시에 맞췄어요.
+669,쌀,noun,uncooked rice; rice grain,쌀 한 포대를 샀어요.
+670,일반,noun,general; ordinary; the public,일반 사람들도 이용할 수 있어요.
+671,재미있다,adjective,to be fun; to be interesting,이 드라마는 정말 재미있어요.
+672,가르치다,verb,to teach,그는 대학에서 디자인을 가르쳐요.
+673,대화,noun,conversation; dialogue,한국어로 대화를 해 봐요.
+674,막다,verb,to block; to stop; to prevent,사고를 막기 위해 조심하세요.
+675,올해,noun,this year,올해 한국으로 이사했어요.
+676,형,noun,older brother (used by males),"형, 같이 축구하자."
+677,달리,adverb,differently; unlike (often -와 달리),예상과 달리 시험이 쉬웠어요.
+678,버리다,verb,to throw away; to abandon,쓰레기를 여기에 버리세요.
+679,붙이다,verb,to stick; to attach; to paste,벽에 포스터를 붙였어요.
+680,인물,noun,person; character; figure,그는 역사적인 인물이에요.
+681,늘,adverb,always; all the time,그는 늘 웃어요.
+682,모두,noun,everyone; everything; all (noun),모두가 기다리고 있어요.
+683,전국,noun,the whole country; nationwide,전국에 비가 와요.
+684,마치다,verb,to finish; to complete,일을 마치고 집에 갔어요.
+685,전,determiner,"all; whole; entire (전 세계 ""the whole world"")",전 세계 사람들이 그 노래를 알아요.
+686,다만,adverb,only; but; however,다만 시간이 좀 걸릴 거예요.
+687,도움,noun,help; assistance,도움이 필요하면 말하세요.
+688,가정,noun,home; family; household,그는 가정을 소중히 여겨요.
+689,걸다,verb,to hang; to make (a call); to bet,코트를 옷걸이에 걸었어요.
+690,빠지다,verb,"to fall into; to come out (a tooth, a stain); to be absorbed in; to be left out",그는 그 드라마에 푹 빠졌어요.
+691,멀다,adjective,to be far,학교가 집에서 멀어요.
+692,버스,noun,bus,버스를 타고 가요.
+693,오늘날,noun,today; nowadays; the present day,오늘날 스마트폰은 꼭 필요해요.
+694,잠시,adverb,for a moment; briefly,잠시만 기다려 주세요.
+695,농업,noun,agriculture; farming,이 지역은 농업이 발달했어요.
+696,대다,verb,to touch; to put (against); to supply,휴대폰을 귀에 대고 말했어요.
+697,식,dependent noun,"style; way; method (한국식 ""Korean style"")",한국식 아침을 먹었어요.
+698,의견,noun,opinion; view,당신의 의견은 어때요?
+699,무대,noun,stage,배우가 무대에 올라갔어요.
+700,사진,noun,photo; photograph,사진 좀 찍어 주시겠어요?
+701,주장,noun,claim; assertion; argument,그 주장에는 근거가 부족해요.
+702,표현하다,verb,to express,감정을 말로 표현하기 어려워요.
+703,인하다,verb,to be caused by (usually -로 인해),눈으로 인해 비행기가 늦었어요.
+704,이상하다,adjective,to be strange; to be odd,냄새가 이상해요.
+705,제일,noun,the first; the best; number one,건강이 제일이에요.
+706,붙다,verb,to stick; to be attached; to pass (an exam),시험에 붙었어요!
+707,아마,adverb,probably; perhaps,아마 내일 비가 올 거예요.
+708,얘기하다,verb,to talk; to tell (casual form of 이야기하다),나중에 다시 얘기해요.
+709,잇다,verb,to connect; to join; to continue; to succeed (inherit),그는 아버지의 가업을 이었어요.
+710,조금,adverb,a little; a bit (adverb),조금 쉬었다가 해요.
+711,경기,noun,game; match; competition,오늘 축구 경기가 있어요.
+712,목적,noun,purpose; goal; aim,여행의 목적이 뭐예요?
+713,태도,noun,attitude; manner,그의 태도가 마음에 들어요.
+714,남성,noun,man; male (formal),남성용 화장실은 이쪽이에요.
+715,주위,noun,surroundings; around,주위를 둘러보세요.
+716,대책,noun,countermeasure; plan to deal with,정부가 대책을 발표했어요.
+717,그만,adverb,that much; stop (that's enough); just,이제 그만 하세요.
+718,발생하다,verb,to occur; to break out,큰 화재가 발생했어요.
+719,다리,noun,leg; bridge (homonym),다리가 아파요.
+720,아무,determiner,any; no (with negative: 아무 것도),아무 데나 앉으세요.
+721,어쩌다,verb,to happen by chance; how come (어쩌다가),어쩌다 그렇게 됐어요?
+722,재료,noun,material; ingredient,요리 재료를 샀어요.
+723,각각,adverb,each; respectively,각각 다른 색을 골랐어요.
+724,결코,adverb,never; by no means (with negative),저는 결코 포기하지 않아요.
+725,옮기다,verb,to move; to transfer; to carry,책상을 창가로 옮겼어요.
+726,항상,adverb,always,그는 항상 일찍 와요.
+727,해,noun,sun; year,해가 지고 있어요.
+728,잃다,verb,to lose,지갑을 잃었어요.
+729,자유,noun,freedom; liberty,표현의 자유는 중요해요.
+730,책임,noun,responsibility,이건 제 책임이에요.
+731,바뀌다,verb,to be changed; to change,계획이 바뀌었어요.
+732,비슷하다,adjective,to be similar,두 사람은 성격이 비슷해요.
+733,심하다,adjective,to be severe; to be extreme; to be harsh,오늘은 바람이 심해요.
+734,경쟁,noun,competition; rivalry,이 시장은 경쟁이 치열해요.
+735,달러,dependent noun,dollar,이 책은 이십 달러예요.
+736,사랑하다,verb,to love,가족을 사랑해요.
+737,아니,interjection,"no (casual; also ""oh my"" in surprise)","아니, 그게 아니고."
+738,여름,noun,summer,여름에는 정말 더워요.
+739,자라다,verb,to grow (up),저는 시골에서 자랐어요.
+740,회,dependent noun,"time(s); round; episode (counter, Sino-Korean)",이 모임은 일 년에 네 회 열려요.
+741,구체적,noun,"being concrete; specific (구체적으로 ""specifically"")",좀 더 구체적으로 설명해 주세요.
+742,기회,noun,opportunity; chance,좋은 기회를 놓쳤어요.
+743,실시하다,verb,to carry out; to implement; to conduct,정부가 새로운 제도를 실시했어요.
+744,지구,noun,the Earth,지구를 지켜야 해요.
+745,번째,dependent noun,"-th (ordinal: 첫 번째, 두 번째)",오른쪽에서 세 번째 건물이에요.
+746,소비자,noun,consumer,소비자의 의견을 들어야 해요.
+747,싫다,adjective,to dislike; to hate; to not want,저는 추운 날씨가 싫어요.
+748,규모,noun,scale; size,이 회사는 규모가 커요.
+749,기준,noun,standard; criterion; basis,선택의 기준이 뭐예요?
+750,말,dependent noun,"end (of a period: 이번 달 말 ""end of this month"")",이번 달 말에 이사해요.
+751,반드시,adverb,surely; without fail; must,이 서류는 반드시 제출해야 해요.
+752,셈,dependent noun,calculation; amounts to; as good as (in -ㄴ 셈이다),이 정도면 거의 다 끝난 셈이에요.
+753,갖추다,verb,to have; to be equipped with; to prepare,이 집은 필요한 시설을 다 갖추고 있어요.
+754,그러니까,adverb,so; that's why; I mean (conversational),그러니까 제 말은 내일 하자는 거예요.
+755,받아들이다,verb,to accept; to take in,그의 제안을 받아들였어요.
+756,값,noun,price; cost; value,값이 너무 비싸요.
+757,현장,noun,site; scene; the field (work site),공사 현장에 다녀왔어요.
+758,건설,noun,construction,새 다리 건설이 내년에 끝나요.
+759,꺼내다,verb,to take out; to pull out,가방에서 지갑을 꺼냈어요.
+760,노동자,noun,worker; laborer,노동자들의 권리를 보호해야 해요.
+761,동네,noun,neighborhood,이 동네는 조용하고 안전해요.
+762,언제나,adverb,always; at any time,그는 언제나 친절해요.
+763,완전히,adverb,completely; entirely,일을 완전히 끝냈어요.
+764,자동차,noun,car; automobile,자동차를 새로 샀어요.
+765,전하다,verb,to convey; to deliver (a message); to pass on,부모님께 안부 전해 주세요.
+766,존재하다,verb,to exist,그런 문제는 어디에나 존재해요.
+767,개월,dependent noun,"month(s) (counter: 삼 개월 ""three months"")",한국어를 육 개월 동안 배웠어요.
+768,맞다,verb,to welcome; to greet; to receive (guests); to be hit (by rain),손님을 반갑게 맞았어요.
+769,별로,adverb,not particularly; not really (with negative),별로 배고프지 않아요.
+770,어린이,noun,"child (formal; also in 어린이날 ""Children's Day"")",어린이는 무료입니다.
+771,정하다,verb,to decide; to set; to fix,약속 시간을 정했어요.
+772,한마디,noun,a word; a single word,한마디만 할게요.
+773,유지하다,verb,to maintain; to keep up,건강을 유지하려고 운동해요.
+774,이데올로기,noun,ideology,이데올로기의 차이로 갈등이 생겼어요.
+775,공부하다,verb,to study,저는 매일 한국어를 공부해요.
+776,대중,noun,the public; the masses,이 노래는 대중에게 인기가 많아요.
+777,늘어나다,verb,to increase; to grow,관광객 수가 늘어났어요.
+778,닦다,verb,to wipe; to clean; to brush (teeth); to polish,자기 전에 이를 닦으세요.
+779,만,dependent noun,"after (a period of time: 십 년 만에 ""after ten years"")",오 년 만에 친구를 만났어요.
+780,말씀,noun,words; speech (honorific/humble form of 말),선생님 말씀 잘 들었어요.
+781,괜찮다,adjective,to be okay; to be fine; to be not bad,괜찮아요. 걱정하지 마세요.
+782,눈물,noun,tears,영화를 보고 눈물이 났어요.
+783,각종,noun,all kinds of; various,각종 음료가 준비되어 있어요.
+784,빛,noun,light; color; glow,창문으로 햇빛이 들어와요.
+785,아니,adverb,"no; not (adverb: 아니 먹다, mostly in writing); oh (surprise)","아니, 이게 웬일이에요?"
+786,피하다,verb,to avoid; to dodge,러시아워를 피해서 출발했어요.
+787,거치다,verb,to go through; to pass through; to stop by,이 기차는 대전을 거쳐 부산으로 가요.
+788,나아가다,verb,to advance; to move forward; to go on,한 걸음 더 나아가 봐요.
+789,지식,noun,knowledge,그는 건축에 대한 지식이 많아요.
+790,현재,noun,the present; now (noun),현재의 상황은 좋지 않아요.
+791,여전히,adverb,still; as before,그는 여전히 바빠요.
+792,주인,noun,owner; master; host,이 가게 주인은 친절해요.
+793,발견하다,verb,to discover; to find,오래된 사진을 발견했어요.
+794,선,noun,line,선을 넘지 마세요.
+795,인류,noun,humankind; humanity,인류의 역사는 길어요.
+796,특징,noun,characteristic; feature,이 건물의 특징은 둥근 지붕이에요.
+797,드리다,auxiliary verb,"(auxiliary; humble, after -어/아) to do for (someone respected)",제가 도와 드릴게요.
+798,선수,noun,athlete; player,그는 유명한 축구 선수예요.
+799,형식,noun,form; format; formality,보고서 형식을 지켜 주세요.
+800,마련하다,verb,to prepare; to arrange; to raise (funds),집을 마련하기가 어려워요.
+801,반,noun,half,반만 주세요.
+802,발표하다,verb,to announce; to present,회의에서 디자인을 발표했어요.
+803,주제,noun,subject; topic; theme,오늘 수업의 주제는 가족이에요.
+804,걸치다,verb,to span; to range over; to drape over,공사가 3년에 걸쳐 진행됐어요.
+805,겪다,verb,to experience; to go through (hardship),이사하면서 어려움을 많이 겪었어요.
+806,관점,noun,point of view; perspective,관점에 따라 생각이 달라요.
+807,귀,noun,ear,귀가 아파요.
+808,기본,noun,basics; the basic; foundation,기본부터 다시 배워요.
+809,미터,dependent noun,meter (unit),여기서 백 미터만 가면 돼요.
+810,사라지다,verb,to disappear; to vanish,안경이 사라졌어요.
+811,어떠하다,adjective,to be how; to be in what state (formal form of 어떻다),그 일은 어떠했습니까?
+812,감정,noun,emotion; feeling,감정을 숨기지 마세요.
+813,기억,noun,memory; recollection,그날의 기억이 생생해요.
+814,놈,dependent noun,guy; fellow; brat (informal and can be rude),그놈 참 귀엽네.
+815,인기,noun,popularity,이 카페는 학생들에게 인기가 많아요.
+816,배,noun,stomach; belly,배가 고파요.
+817,아파트,noun,apartment,우리는 아파트에 살아요.
+818,가끔,adverb,sometimes; occasionally,가끔 한강에서 자전거를 타요.
+819,구성,noun,composition; structure; makeup,팀 구성이 바뀌었어요.
+820,술,dependent noun,"spoonful (counter: 밥 한 술 ""a spoonful of rice"")",한 술만 더 드세요.
+821,실제로,adverb,in reality; actually,실제로 보니까 더 커요.
+822,짧다,adjective,to be short,이번 휴가는 너무 짧았어요.
+823,고맙다,adjective,to be thankful; to be grateful,도와줘서 고마워요.
+824,관리,noun,management; maintenance; administration,이 건물은 관리가 잘되어 있어요.
+825,그곳,pronoun,that place; there,그곳에 다시 가고 싶어요.
+826,달다,auxiliary verb,(auxiliary; after -어/아) to ask someone to do something for oneself (-어 달라고 하다),친구가 사진을 찍어 달라고 했어요.
+827,보다,adverb,"more; further (formal, before adjectives: 보다 나은)",보다 나은 방법을 찾아봅시다.
+828,비롯하다,verb,"to begin with; including (in -를 비롯해 ""including"")",사장님을 비롯해 모든 직원이 참석했어요.
+829,과연,adverb,indeed; as expected; I wonder (if really),과연 그가 올까요?
+830,들리다,verb,to be heard; to sound,어디선가 음악 소리가 들려요.
+831,달리다,verb,to run; to dash,아이들이 운동장에서 달리고 있어요.
+832,바쁘다,adjective,to be busy,요즘 너무 바빠요.
+833,이전,noun,before; former times; previous,이전 주소로 편지가 왔어요.
+834,인정하다,verb,to acknowledge; to admit; to recognize,자신의 실수를 인정했어요.
+835,자,dependent noun,"person; one who (formal: 신청자 ""applicant"")",이 일은 경험이 있는 자만 지원할 수 있다.
+836,중앙,noun,the center; central,광장 중앙에 분수가 있어요.
+837,나쁘다,adjective,to be bad,날씨가 나빠요.
+838,불구하다,verb,"to disregard (in -에도 불구하고 ""despite"")",비에도 불구하고 많은 사람이 왔어요.
+839,시키다,verb,to order (food); to make someone do,피자를 시켰어요.
+840,게임,noun,game,아들은 컴퓨터 게임을 좋아해요.
+841,국제,noun,international,국제 회의가 서울에서 열려요.
+842,그룹,noun,group,그룹으로 나눠서 토론해요.
+843,인생,noun,life (one's life course),인생은 짧아요.
+844,전통,noun,tradition,한옥은 한국의 전통 건축이에요.
+845,기르다,verb,"to raise (kids, pets); to grow (hair, plants); to develop (a skill)",강아지를 기르고 싶어요.
+846,잔,noun,cup; glass,물 한 잔 주세요.
+847,조사하다,verb,to investigate; to examine; to survey,원인을 자세히 조사했어요.
+848,커다랗다,adjective,to be huge; to be very big,커다란 나무가 있어요.
+849,있다,verb,to stay; to remain (as a verb: 가만히 있다),여기 가만히 있어.
+850,시인,noun,poet,윤동주는 유명한 시인이에요.
+851,언제,adverb,"sometime; when (adverb: 언제 한번 ""sometime"")",언제 한번 같이 밥 먹어요.
+852,외,dependent noun,besides; except; other than,저 외에 세 명이 더 와요.
+853,평가,noun,evaluation; assessment,평가 결과가 좋았어요.
+854,내려오다,verb,to come down; to be handed down,위층에서 내려오세요.
+855,위치,noun,location; position,사무실 위치가 좋아요.
+856,줄이다,verb,to reduce; to cut down; to shorten,설탕을 줄이세요.
+857,가격,noun,price,가격이 얼마예요?
+858,달라지다,verb,to change; to become different,그는 많이 달라졌어요.
+859,비다,verb,to be empty; to be vacant,이 자리 비었어요?
+860,삼국,noun,the Three Kingdoms (period of Korean history),삼국 시대에 대해 배웠어요.
+861,손님,noun,guest; customer,"손님, 뭘 드릴까요?"
+862,원하다,verb,to want; to wish,원하는 걸 고르세요.
+863,통신,noun,communication; telecommunication,통신 요금이 비싸요.
+864,확인하다,verb,to confirm; to check; to verify,예약을 확인했어요.
+865,모임,noun,meeting; gathering; club,주말에 동창 모임이 있어요.
+866,수,noun,number; count,학생 수가 늘었어요.
+867,아무,pronoun,anyone; anybody; nobody (with negative),아무도 없어요.
+868,웃음,noun,laughter; smile,그의 웃음이 밝아요.
+869,기계,noun,machine,이 기계는 어떻게 써요?
+870,모양,dependent noun,it seems; appears (in -ㄴ 모양이다),밖에 비가 오는 모양이에요.
+871,물질,noun,matter; substance; material,이 물질은 위험해요.
+872,아나운서,noun,announcer; anchor,그녀는 뉴스 아나운서예요.
+873,뉴스,noun,news,뉴스를 봤어요?
+874,살아가다,verb,to live on; to get by,사람은 서로 도우며 살아가요.
+875,펴다,verb,"to spread; to unfold; to open (a book, umbrella)",책을 펴세요.
+876,배,noun,times; -fold; double,가격이 두 배로 올랐어요.
+877,수업,noun,class; lesson,오늘 수업은 몇 시에 끝나요?
+878,겨울,noun,winter,겨울에는 눈이 와요.
+879,종교,noun,religion,종교의 자유가 있어요.
+880,층,noun,floor; story; layer,사무실은 5층이에요.
+881,자연스럽다,adjective,to be natural,발음이 자연스러워요.
+882,장,dependent noun,sheet (counter for flat things: 종이 한 장),표 두 장 주세요.
+883,돌다,verb,to turn; to go around; to circulate,오른쪽으로 도세요.
+884,식사,noun,meal,식사하셨어요?
+885,안다,verb,to hug; to hold in one's arms,엄마가 아기를 안았어요.
+886,이해,noun,understanding,이해해 줘서 고마워요.
+887,잊다,verb,to forget,비밀번호를 잊어버렸어요.
+888,제시하다,verb,to present; to suggest; to propose,그는 새로운 해결책을 제시했어요.
+889,반,noun,class; homeroom (a group of students within a grade),우리 아들은 2반이에요.
+890,불과하다,adjective,to be no more than; to be merely,그건 핑계에 불과해요.
+891,혹은,adverb,or; either (formal),전화 혹은 이메일로 연락 주세요.
+892,엄청나다,adjective,to be enormous; to be tremendous,사람이 엄청나게 많아요.
+893,편,dependent noun,side; tends to be (in -는 편이다),저는 일찍 자는 편이에요.
+894,텔레비전,noun,television,텔레비전을 켜 주세요.
+895,파악하다,verb,to grasp; to understand; to figure out,상황을 빨리 파악해야 해요.
+896,편,dependent noun,"piece; work (counter for films, poems, stories)",영화 두 편을 연달아 봤어요.
+897,실천,noun,practice; putting into action,계획보다 실천이 중요해요.
+898,노력하다,verb,to make an effort; to try hard,더 잘하려고 노력하고 있어요.
+899,보호,noun,protection; care,자연 보호에 힘써야 해요.
+900,씻다,verb,to wash,손을 깨끗이 씻으세요.
+901,한편,noun,one side; one part; on the one hand,방 한편에 책상이 있어요.
+902,늦다,adjective,to be late,너무 늦었어요. 이제 자야 해요.
+903,이웃,noun,neighbor,이웃이 떡을 가져왔어요.
+904,편지,noun,letter (mail),할머니께 편지를 썼어요.
+905,공동,noun,joint; common; shared,공동 작업을 했어요.
+906,까닭,noun,reason; cause,그 까닭을 모르겠어요.
+907,방안,noun,plan; measure; way (to solve something),좋은 방안을 찾아봅시다.
+908,센티미터,dependent noun,centimeter,키가 180센티미터예요.
+909,팔,noun,arm,팔을 다쳤어요.
+910,분명하다,adjective,to be clear; to be obvious; to be certain,그의 대답은 분명했어요.
+911,분석,noun,analysis,데이터 분석을 해야 해요.
+912,소녀,noun,girl; young girl,소녀가 노래를 불러요.
+913,지나가다,verb,to pass by; to go past,버스가 그냥 지나갔어요.
+914,차,dependent noun,"purpose; for (출장 차 ""for a business trip""); order (1차 ""first round"")",출장 차 부산에 왔어요.
+915,상품,noun,goods; merchandise; product,이 상품은 인기가 많아요.
+916,설명,noun,explanation; description,설명을 잘 들으세요.
+917,훌륭하다,adjective,to be excellent; to be great; to be admirable,정말 훌륭한 작품이에요.
+918,관계자,noun,person concerned; official; insider,관계자 외 출입 금지.
+919,새로,adverb,newly; anew,새로 산 신발이에요.
+920,세,dependent noun,years of age (formal counter: 40세),그는 45세예요.
+921,이어지다,verb,to be continued; to be connected; to lead to,회의가 저녁까지 이어졌어요.
+922,티브이,noun,TV,티브이를 끄고 자세요.
+923,봄,noun,spring (season),봄에는 벚꽃이 피어요.
+924,종류,noun,kind; type; variety,어떤 종류의 음악을 좋아해요?
+925,낮다,adjective,to be low,이 의자는 너무 낮아요.
+926,어깨,noun,shoulder,어깨가 아파요.
+927,지적하다,verb,to point out,선생님이 제 실수를 지적했어요.
+928,부부,noun,married couple; husband and wife,저 부부는 사이가 좋아요.
+929,오래,adverb,for a long time; long,오래 기다렸어요?
+930,요구,noun,demand; request; requirement,고객의 요구에 맞춰 디자인했어요.
+931,키우다,verb,to raise; to bring up; to grow,두 아이를 키우고 있어요.
+932,눕다,verb,to lie down,피곤해서 좀 누웠어요.
+933,발달하다,verb,to develop; to advance,이 도시는 교통이 발달했어요.
+934,발전하다,verb,to develop; to progress; to grow,한국 경제는 빠르게 발전했어요.
+935,여행,noun,travel; trip,여행은 즐거웠어요?
+936,죽음,noun,death,그의 죽음에 모두 슬퍼했어요.
+937,고통,noun,pain; suffering,고통을 참았어요.
+938,등장하다,verb,to appear; to enter (the stage); to be introduced,새로운 기술이 등장했어요.
+939,공,noun,ball,공을 차요.
+940,듯이,dependent noun,"as if; like (after a modifier, variant of 듯)",그는 아무 일도 없었다는 듯이 말했어요.
+941,어울리다,verb,to suit; to match; to get along with,이 색이 당신에게 잘 어울려요.
+942,오월,noun,May,오월에는 날씨가 좋아요.
+943,쉬다,verb,to rest; to take a break,좀 쉬세요.
+944,알리다,verb,to inform; to let (someone) know,도착하면 알려 주세요.
+945,차다,verb,to be full; to be filled,버스가 사람들로 꽉 찼어요.
+946,과,noun,lesson; chapter; department (section of an office),오늘은 3과를 공부해요.
+947,멀리,adverb,far away; far,멀리 가지 마세요.
+948,빼다,verb,to take out; to remove; to subtract; to exclude,양파는 빼 주세요.
+949,예정,noun,plan; schedule; expected (to),다음 주에 출장 갈 예정이에요.
+950,오빠,noun,older brother (used by females),"오빠, 어디야?"
+951,즐겁다,adjective,to be pleasant; to be enjoyable,즐거운 주말 보내세요.
+952,한계,noun,limit; limitation,체력의 한계를 느꼈어요.
+953,흔히,adverb,commonly; often,흔히 하는 실수예요.
+954,바탕,noun,foundation; basis; background,경험을 바탕으로 책을 썼어요.
+955,사월,noun,April,사월에 벚꽃이 펴요.
+956,싸우다,verb,to fight; to argue,아이들이 장난감 때문에 싸웠어요.
+957,언제,pronoun,when (pronoun),생일이 언제예요?
+958,예쁘다,adjective,to be pretty,꽃이 정말 예뻐요.
+959,갈등,noun,conflict; tension,두 사람 사이에 갈등이 있어요.
+960,느껴지다,verb,to be felt; to feel (passive),가을이 느껴져요.
+961,의지,noun,will; volition; determination,강한 의지가 필요해요.
+962,전문,noun,specialty; expertise; profession,그는 건축 전문 기자예요.
+963,정확하다,adjective,to be accurate; to be precise,정확한 시간을 알려 주세요.
+964,초기,noun,early stage; beginning period,초기에는 실수가 많았어요.
+965,나중,noun,later; afterward,나중에 다시 연락할게요.
+966,등,noun,back (of the body),등이 가려워요.
+967,맛있다,adjective,to be delicious,이 김치찌개 정말 맛있어요.
+968,며칠,noun,a few days; what day of the month,며칠 동안 쉬었어요.
+969,신경,noun,"nerves; attention; concern (신경 쓰다 ""to care, to mind"")",너무 신경 쓰지 마세요.
+970,찾아오다,verb,to come to see; to visit; to come by,친구가 집에 찾아왔어요.
+971,미,noun,beauty,이 건물은 단순함의 미를 보여 줘요.
+972,사용,noun,use; usage,사용 방법을 알려 주세요.
+973,시선,noun,gaze; eyes; attention,사람들의 시선이 그에게 모였어요.
+974,아무런,determiner,any (with negative: no ... at all),아무런 문제가 없어요.
+975,언론,noun,the press; the media,언론에서 그 사건을 보도했어요.
+976,투자,noun,investment,부동산 투자에 관심이 있어요.
+977,지원,noun,support; aid; assistance,정부의 지원을 받았어요.
+978,결정하다,verb,to decide; to determine,한국에 살기로 결정했어요.
+979,경영,noun,management; business administration,그는 경영을 전공했어요.
+980,목표,noun,goal; target,올해 목표는 한국어 시험 합격이에요.
+981,성장,noun,growth,경제 성장이 느려졌어요.
+982,숲,noun,forest; woods,숲속을 걸었어요.
+983,없어지다,verb,to disappear; to be gone,제 우산이 없어졌어요.
+984,작년,noun,last year,작년에 결혼했어요.
+985,내려가다,verb,to go down; to descend,계단으로 내려가세요.
+986,떠오르다,verb,to rise; to come to mind; to float up,좋은 생각이 떠올랐어요.
+987,미치다,verb,to reach; to affect; to influence (-에 영향을 미치다),날씨가 기분에 영향을 미쳐요.
+988,새벽,noun,dawn; early morning,새벽 다섯 시에 일어났어요.
+989,쓰레기,noun,trash; garbage,쓰레기는 여기에 버리세요.
+990,얼른,adverb,quickly; promptly,얼른 와서 밥 먹어.
+991,임금,noun,wages; pay,최저 임금이 올랐어요.
+992,피해,noun,damage; harm,태풍 피해가 컸어요.
+993,한,noun,limit; as long as (in -는 한),제가 할 수 있는 한 도와드릴게요.
+994,무섭다,adjective,to be scary; to be afraid,저는 높은 곳이 무서워요.
+995,직장,noun,workplace; job,직장이 집에서 멀어요.
+996,참다,verb,to endure; to put up with; to hold back,조금만 참으세요.
+997,크기,noun,size,크기가 딱 맞아요.
+998,고기,noun,meat,고기를 구워 먹어요.
+999,남기다,verb,to leave (behind); to save (for later),메시지를 남겨 주세요.
+1000,서양,noun,the West; Western world,서양 음식과 한국 음식은 많이 달라요.
