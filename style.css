@@ -116,6 +116,15 @@ body {
   font-size: 54px;
 }
 
+/* The front of the card: the word with its example sentence below. */
+.prompt {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+
 .field {
   width: 100%;
   overflow-wrap: anywhere;
@@ -128,6 +137,7 @@ body {
   text-transform: uppercase;
 }
 
+.prompt [lang="ko"],
 .field [lang="ko"] {
   word-break: keep-all;
 }

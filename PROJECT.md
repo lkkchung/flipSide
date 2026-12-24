@@ -15,8 +15,8 @@ A minimalist, free flashcard web app for phones. Each deck is a CSV file. The fi
 ## How it works
 
 1. Open the app and see the deck name and word count. Under "How many cards?", tap **20**, **40**, **80** or **200** to start.
-2. See a word. Tap **Flip Card**.
-3. See the definition, part of speech and an example sentence.
+2. See a word and an example sentence. Tap **Flip Card**.
+3. See the definition, part of speech and the example sentence again.
 4. Tap ✓ if you knew it or ✗ if you didn't. The next card appears.
 5. After the last card, the words you missed come back for review.
 6. See your results. Tap **Start Over** to go back to the start screen.
@@ -26,7 +26,7 @@ You can tap **Quit** at the top of the card at any time. It ends the session and
 ## Version one
 
 1. **Deck from one CSV**, supplied with the app and loaded automatically
-2. **Flip card:** word on the front, details on the back
+2. **Flip card:** word and example sentence on the front, details on the back
 3. **✓ / ✗ marking**, with a small "remaining" counter on the card
 4. **End-of-session review:** missed words repeat until each one is marked right
 5. **Tally per word:** right and wrong counts, saved on the device
@@ -124,6 +124,7 @@ The layers named "spacer" are empty and only there for spacing. They are not div
 
 ### Changes from Figma
 
+- **Example sentence on the front too,** under the word, without a label. It gives context, which helps with words that share a spelling. In Figma the front has only the word.
 - **Bigger buttons:** at least 44px tall. They are 27px in Figma, which is small for touch.
 - **Darker green:** `#009e2d` instead of `#00c839`. Contrast on the card goes from 2.0:1 to 3.2:1; the accessibility minimum for large text is 3:1.
 - **Korean font:** Inter has no Korean letters, so Korean text uses the fonts built into phones and computers (Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic).
@@ -164,7 +165,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no server.
 ## Open questions
 
 1. Keep `flipSide` as the repo name, or change it to lowercase `flipside` so the address is easier to type? The app is live now, so a rename changes its address and resets saved progress for anyone who has used it. The sooner it's decided, the fewer people that affects.
-2. 53 words appear more than once with different meanings, and the front of the card doesn't say which one is meant. Should those cards show the part of speech on the front as a hint?
+2. 53 words appear more than once with different meanings, and the front of the card doesn't label which one is meant. The example sentence on the front now gives context. Is that enough, or should those cards also show the part of speech?
 3. **Missed words pile up at 15%.** The weak-word places fill up faster than they empty, and the extra words wait until all the new words are used up. A simulation of 30 sessions of 20 cards, assuming weak words are answered right 60% of the time:
 
    | Share for weak words | Misses 10% of new words | Misses 25% | Misses 40% |

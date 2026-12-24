@@ -130,7 +130,9 @@ function showCard() {
 
   const frontWord = word();
   const flipButton = button("Flip Card", flip);
-  const front = face("front", counter(), quitButton(), frontWord, flipButton);
+  const prompt = el("div", { className: "prompt" }, frontWord);
+  if (current.example) prompt.append(el("p", { lang: DECK.lang }, current.example));
+  const front = face("front", counter(), quitButton(), prompt, flipButton);
   front.onclick = flip;
 
   const back = face("back", counter(), quitButton(), word(), field("Definition", current.definition));
